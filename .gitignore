@@ -1,0 +1,48 @@
+# ── Credentials (never commit) ────────────────────────────────────────
+config.py
+.env
+*.env
+secrets.py
+
+# ── Python ────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# ── Virtual environments ───────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Logs & output ─────────────────────────────────────────────────────
+*.log
+close_log.txt
+nohup.out
+
+# ── OS / editor ───────────────────────────────────────────────────────
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ── Jupyter ───────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── Home-directory noise (repo lives in ~) ────────────────────────────
+# Only track the project files explicitly; ignore everything else.
+*
+!.gitignore
+!README.md
+!earnings_iv_crush.py
+!paper_trade.py
+!close_positions.py
+!gamma_scalping_backtest.py
