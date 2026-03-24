@@ -45,4 +45,5 @@ nohup.out
 !earnings_iv_crush.py
 !paper_trade.py
 !close_positions.py
+!auto_trader.py
 !gamma_scalping_backtest.py
